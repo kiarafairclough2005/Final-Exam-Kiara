@@ -1,0 +1,75 @@
+/*
+Theme Name:     final exam theme 
+Description:    
+Author:         kiarafairclough@icloud.com
+Template:       storefront
+
+(optional values you can add: Theme URI, Author URI, Version, License, License URI, Tags, Text Domain)
+*/
+body {
+  background: linear-gradient(135deg, #f8e1ff, #ffe4f2);
+  font-family: 'Poppins', sans-serif;
+  color: #4b2e5e;
+}
+
+h1, h2, h3 {
+  color: #8e44ad;
+}
+
+a {
+  color: #d63384;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #a61e4d;
+}
+
+button, .btn {
+  background: linear-gradient(135deg, #d63384, #8e44ad);
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover, .btn:hover {
+  background: linear-gradient(135deg, #b82e72, #6c3483);
+}
+
+.card, .post, .product {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(142, 68, 173, 0.15);
+  margin-bottom: 20px;
+}
+
+header {
+  background: linear-gradient(135deg, #8e44ad, #d63384);
+  padding: 20px;
+  color: white;
+  text-align: center;
+}
+
+footer {
+  background: #4b2e5e;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+input, textarea, select {
+  border: 2px solid #e0b3ff;
+  border-radius: 8px;
+  padding: 10px;
+  width: 100%;
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: #d63384;
+  box-shadow: 0 0 5px rgba(214, 51, 132, 0.5);
+}
